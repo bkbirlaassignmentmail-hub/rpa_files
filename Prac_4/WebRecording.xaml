@@ -1,0 +1,190 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="WebRecording" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="WebRecording_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.ComponentModel</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="WebRecording" sap:VirtualizedContainerService.HintSize="890,1739.2" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Google" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,1716" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" IsDisplayNameAuto="True" ScopeGuid="fff93663-9dd6-4af9-95d9-104d2869d5d7" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,1522.4" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into ''TEXTAREA APjFqb''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="fff93663-9dd6-4af9-95d9-104d2869d5d7" Text="Garbage In Garbage Out wiki" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="google.com" DesignTimeRectangle="514, 397, 552, 62" DesignTimeScaleFactor="1.25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' /&gt;" FuzzySelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' type='' class='gLFyf' aaname='Search' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="97355176-d3f8-40ee-acdd-e06921dd132a" InformativeScreenshot="3e48c92c40dccc1a5dd5a1523131bb32.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Google' /&gt;" SearchSteps="Selector" Version="V6">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,256.8" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="fff93663-9dd6-4af9-95d9-104d2869d5d7" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Garbage in, garbage out''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,193.6" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fff93663-9dd6-4af9-95d9-104d2869d5d7" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="google.com/search" DesignTimeRectangle="183, 428, 275, 39" DesignTimeScaleFactor="1.25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H3' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='H3' type='' class='LC20lb MBeuO DKV0Md' aaname='Garbage in, garbage out' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Garbage in, garbage out' /&gt;" Guid="f100728d-2fc9-4328-a8c7-739113cc16e2" InformativeScreenshot="47493f3635124847467505f4622d0856.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='GIGO' /&gt;" SearchSteps="Selector" Version="V6">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''hide''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,193.6" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fff93663-9dd6-4af9-95d9-104d2869d5d7" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="en.wikipedia.org/wiki/Garbage_in,_garbage_out" DesignTimeRectangle="175, 344, 48, 27" DesignTimeScaleFactor="1.25" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='hide' parentid='vector-toc' tag='BUTTON' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='hide' parentid='vector-toc' tag='BUTTON' type='' class='vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='hide' /&gt;" Guid="faf49da5-bad2-40ac-a218-4d968404f21b" InformativeScreenshot="c8bb7541b6466e8122447ed47534c3ee.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Garbage in, garbage out - Wikipedia' /&gt;" SearchSteps="Selector" Version="V6">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Garbage in, garbage out''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,193.6" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fff93663-9dd6-4af9-95d9-104d2869d5d7" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="en.wikipedia.org/wiki/Garbage_in,_garbage_out" DesignTimeRectangle="120, 225, 176, 14" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Garbage in, garbage out - Wikipedia' cls='Chrome_RenderWidgetHostHWND' title='Chrome Legacy Window' /&gt;&lt;ctrl name='Garbage in, garbage out - Wikipedia' role='document' /&gt;&lt;ctrl name='Wikipedia The Free Encyclopedia' role='link' /&gt;&lt;ctrl name='The Free Encyclopedia' role='graphic' /&gt;" Guid="a8cb6855-228e-45b0-ab09-7ec68c406e68" ImageAccuracyArgument="0.9" ImageBase64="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" InformativeScreenshot="67d0b31f1d7e8ac37c414dfaf523cbbe.jpg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Garbage in, garbage out - Wikipedia - Google Chrome' /&gt;" SearchSteps="Selector, Image" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NCheck Action="Check" DisplayName="Check/Uncheck ''unchecked''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194.4" sap2010:WorkflowViewState.IdRef="NCheck_2" ScopeIdentifier="fff93663-9dd6-4af9-95d9-104d2869d5d7" Version="V5">
+              <uix:NCheck.Target>
+                <uix:TargetAnchorable BrowserURL="en.wikipedia.org/wiki/Garbage_in,_garbage_out" DesignTimeRectangle="1262, 335, 64, 44" DesignTimeScaleFactor="1.25" ElementType="CheckBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-checkbox' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-checkbox' tag='INPUT' type='checkbox' class='vector-dropdown-checkbox ' aaname='Tools &amp;#x9;' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b13b17f9-7c93-42e3-aa8d-b4461c87fe57" InformativeScreenshot="b109be5975b97a88217299c0f7aef3d5.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Garbage in, garbage out - Wikipedia' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="1262, 335, 64, 45" ElementType="Text" FullSelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-label' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-label' tag='LABEL' type='' class='vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet' aaname=' &amp;#x9;' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Tools' /&gt;" Guid="503de323-8f27-44f4-abf5-9e9828534a4a" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NCheck.Target>
+            </uix:NCheck>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''The principle applies t…''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,184.8" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fff93663-9dd6-4af9-95d9-104d2869d5d7" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="en.wikipedia.org/wiki/Garbage_in,_garbage_out" DesignTimeRectangle="141, 350, 1185, 65" DesignTimeScaleFactor="1.25" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='2' parentid='mw-content-text' tag='P' /&gt;" FuzzySelectorArgument="&lt;webctrl type='' parentid='mw-content-text' tag='P' class='' aaname='The principle applies to all logical :  implies , but validity does not imply . In other words, assumptions matter: even if someone is perfectly logical, when they start with false assumptions, they can get a false result. ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='The principle applies to all logical argumentation: soundness implies validity, but validity does not imply soundness. In other words, assumptions matter: even if someone is perfectly logical, when they start with false assumptions, they can get a false result.' /&gt;" Guid="3ec86669-236b-4564-af9e-b002e6b75b4c" InformativeScreenshot="fc1aab77e424c88eeb9c4229271363d6.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Garbage in, garbage out - Wikipedia' /&gt;" SearchSteps="Selector" Version="V6">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="85, 29, 1759, 974" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAACxEAAAsRAX9kX5EAAATcSURBVFhHxZd5bJNlHMcZTNdjZbJANhBPMiMOs5GIRkKUQ3YwHOeYIoFxT6IyIUaNSPiHcSxqFGQoiAuwGFBgU45sXXeUsTlGO3RAWIIwyCJBjTsowrb2/ZjnrX3XPm83SsDwSb5/tP09v9+3z/30A/qFqERgHVBJ74jfRIyIldsHle6LIMoCTsuVQkC0EW3lfCEbePw2/zZURA6RS87fp4HpQJuc6S4QuUROuU5QA6LbgnPiOGzeAPMyIWk8TBaaCJMnwbw3UPI2o9TUyq380Q2JXFy41NPogEWzIG2ct3DyeEia4C2eNBmSUiA5DSU1Hc+UGbgXrUD59YycxUdAT/gXF+Ok7/b9G2Duc5A+1qsUYWACJInikyA5GVLSIHUaSup0PFMzcKfPVeXZsVvOJhA1tDnhb0A/4Qrfh+x4r4HZL9zewJSZgQZWfgCuG3JWgagVYEA/7iVvQ+5wWPMEZD8LC0ZD5hjvMKS+BEkvew2kJKOkiu6fhidtlmagj+I+1PngMxC4zq8Vwz4L5A2DLbGwJg4WJ8LSBHhzBliPgut6T7zLBVYbnqxleKbOCaW4QNRUDYhdK5CqOK+BXdE9BnKegV1rAgvLuFwohftDKe4jURgQW2cPf/8ItQawmeBIJByIgq+HwHfLA8LuEev0k+/iUmgwQb0Jys1QaoZDw6FTv0DuAZXCQCDnRvYYqDXBcROce0+O0qi/3Iua4VSzosnR7OFqqyI3VydgAEqDAeW0CRrM4DSDwwztdjlMIzG3F61XdNpuD8lABIrogdMW1YDSEAmdzXKYhq5wMAkDuYRmwON8QDMgiqvqvCyHaeiK9aH8IB2pN+AYgOJ8ELfTSKfTyD9OA10dVXKYhkickOshIdf9nzwk5op/7NOdGmgcgdsRTtupcFyOCK7Uh/PnlVVymEa+XSHf7vGT+KyQ+mXoBgKWYfelLG6d6q8auFYfrhpwOgbT7W71D+uTjpsw7hN9L4jVIaEuw4CNqKv1EC0nw2isC+OXuv5Yf+7PNzURFJ3P9A/rk89qXDy96QZxeR3Eb7zFqA1dxG/slMME6kak24qdDY9RVNuPY7VhFNaEsf6EkdXV0exsyuF6d4ccHsC2My0M2XaeoVsuEbP1N5789C9GbrrJh0e65FCBuhXrDqP29grVQEFNGJ+fGEBO9UDm22N5tWoEybUz+f5qCW3dLv8mFP9+gVfKj2IoPMDAnSeJ3t6oGYjLa6elTbcEtcNISHccV1zMYW11BCuPRzLd/jATq55iTOVoHrWlEGNLJ9qWgcW6kKHlKzGWvIXh8EcYDmzF8EM+xj2Hify2gugdJ4nZeoG1VUHnT8BxrJuMgr1Ny5hpj+XFqnier0wgrnw8sbbZDLZlMKhsHlFlCzGXZhNZuhzzsVUYD+VhLNqEcd8eLAU2TLtLGHvwrJxWoLuQCAW9kn3R9I5qIKFiTI+Bstc0AxbrEs2A6aePNQPGwoPMqWigrdMtp+z1SiYU9FJa1+pgXM3rDLOlMahsLg+pxRcQVZaFpXQJFutiLCUriDy6GnPxemKKCthyvklO46PXS6lPuvng48gfdWSf/YpR1e8SVTZfNTHQupAoaxaPlOeQ6Shgb0s9bV235KY+bnst9+8J3XDcBXf0MPHpvj7N/HXfHqey/pfn+b9CSGaGdBXBYQAAAABJRU5ErkJggg==" InformativeScreenshot="50fc35f7ebc1241dd34ad68be85dc4e1.jpg" Selector="&lt;html app='chrome.exe' title='Google' /&gt;" Url="https://www.google.com/?zx=1776169631992" Version="V2">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

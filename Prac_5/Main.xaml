@@ -1,0 +1,207 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.Platform</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.CodedWorkflows</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="886.8000000000001,1637.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="484.8,1614.4" sap2010:WorkflowViewState.IdRef="Sequence_4">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="sd2:DataTable" Name="scrappedText" />
+        <Variable x:TypeArguments="x:String" Name="data" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Quotes to Scrape(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,396" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" InteractionMode="DebuggerApi" ScopeGuid="52b7f10c-461b-4e84-b78a-bf91ce6c45be" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,193.6" sap2010:WorkflowViewState.IdRef="Sequence_6">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NExtractDataGeneric x:TypeArguments="sd2:DataTable" ContinueOnError="True" DisplayName="Extract Table Data '“The world as we have c…'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Textual Data'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Author'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column3' Name='Tags'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataNextLink' /&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='span' text='by' idx='1' /&gt;&lt;webctrl tag='small' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column3' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" ExtractedData="[scrappedText]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,133.6" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_1" LimitExtractionTo="Rows" MaximumResults="20" ScopeIdentifier="52b7f10c-461b-4e84-b78a-bf91ce6c45be" Version="V5">
+                <uix:NExtractDataGeneric.NextLink>
+                  <uix:TargetAnchorable BrowserURL="quotes.toscrape.com" DesignTimeRectangle="717, 716, 105, 43" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Next →' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Next →' tag='A' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Next →' /&gt;" Guid="a94b5ef0-24c8-4873-88ba-7a24cf2abcde" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Quotes to Scrape' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset X="0" Y="0" />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NExtractDataGeneric.NextLink>
+                <uix:NExtractDataGeneric.Target>
+                  <uix:TargetAnchorable BrowserURL="https://quotes.toscrape.com/page/2/" ContentHash="xCHsjhUlek2ZPIo_P003Zw" DesignTimeRectangle="33, 321, 1212, 2825" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='row' tag='DIV' /&gt;" Guid="02936d61-4bb8-4f48-982d-bb467379f21e" InformativeScreenshot="1ddd7b87130c57a589d8a6a548aeb9d1.jpg" Reference="n-hoCG05AEOTwDTFhqJdHQ/3obTUCbv8Eio2_UTOVlVgw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Quotes to Scrape' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NExtractDataGeneric.Target>
+              </uix:NExtractDataGeneric>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="295, 50, 1339, 945" BrowserType="Chrome" ContentHash="nzaWljPl3USzdvJpC4h03g" IconBase64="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" InformativeScreenshot="dcc0306b027d5acb2544d1db7fdbfdf9.jpg" Reference="n-hoCG05AEOTwDTFhqJdHQ/crDMnz3Vu0CS-vjG5oQ0jA" Selector="&lt;html app='chrome.exe' title='Quotes to Scrape' /&gt;" Url="https://quotes.toscrape.com/" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+      <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[scrappedText]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="451.2,407.2" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+        <ui:ForEachRow.Body>
+          <ActivityAction x:TypeArguments="sd2:DataRow">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="sd2:DataRow" Name="CurrentRow" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="449.6,225.6" sap2010:WorkflowViewState.IdRef="Sequence_8">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <Assign sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="Assign_1">
+                <Assign.To>
+                  <OutArgument x:TypeArguments="x:String">[data]</OutArgument>
+                </Assign.To>
+                <Assign.Value>
+                  <InArgument x:TypeArguments="x:String">[data + CurrentRow("Textual Data").ToString + " | " + CurrentRow("Author").ToString + " | " + CurrentRow("Tags").ToString + " | " + Environment.NewLine]</InArgument>
+                </Assign.Value>
+              </Assign>
+            </Sequence>
+          </ActivityAction>
+        </ui:ForEachRow.Body>
+      </ui:ForEachRow>
+      <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="451.2,122.4" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[data]" />
+      <ui:AppendWriteCsvFile PathResource="{x:Null}" AddHeaders="True" CsvAction="Write" DataTable="[scrappedText]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="Write CSV" FilePath="C:/Users/vighn/Downloads/output.csv" sap:VirtualizedContainerService.HintSize="451.2,272" sap2010:WorkflowViewState.IdRef="AppendWriteCsvFile_1" ShouldQuote="True" />
+      <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{&quot;Why do you wanna be the best when you can always be better!&quot;, &quot;VR&quot;, &quot;Tags: abilities deep-thoughts change&quot;}]" DataTable="[scrappedText]" DisplayName="Add Data Row" sap:VirtualizedContainerService.HintSize="451.2,220" sap2010:WorkflowViewState.IdRef="AddDataRow_1" />
+      <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="451.2,113.6" sap2010:WorkflowViewState.IdRef="WriteLine_1" Text="[&quot;Total rows in Data Table: &quot; + scrappedText.Rows.Count.ToString() + Environment.NewLine +&#xD;&#xA;&quot;First Quote: &quot; + Environment.NewLine +&#xD;&#xA;&quot;Quote: &quot; + scrappedText.Rows(0)(&quot;Textual Data&quot;).ToString() + Environment.NewLine +&#xD;&#xA;&quot;Author: &quot; + scrappedText.Rows(0)(&quot;Author&quot;).ToString() + Environment.NewLine +&#xD;&#xA;scrappedText.Rows(0)(&quot;Tags&quot;).ToString() + Environment.NewLine +&#xD;&#xA;&quot;My Quote: &quot; + Environment.NewLine +&#xD;&#xA;&quot;Quote: &quot; + scrappedText.Rows(scrappedText.Rows.Count - 1)(&quot;Textual Data&quot;).ToString() + Environment.NewLine +&#xD;&#xA;&quot;Author: &quot; + scrappedText.Rows(scrappedText.Rows.Count - 1)(&quot;Author&quot;).ToString() + Environment.NewLine +&#xD;&#xA;scrappedText.Rows(scrappedText.Rows.Count - 1)(&quot;Tags&quot;).ToString()]" />
+    </Sequence>
+  </Sequence>
+</Activity>
